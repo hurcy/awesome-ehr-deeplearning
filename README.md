@@ -28,6 +28,8 @@ Over the past decade, the volume of EHR has exploded and will be in the future. 
 
 ### Survey
 
+- [[ref](https://github.com/shmlkv/dna-claude-analysis)] - **DNA Claude Analysis: Personal Genome Analysis Toolkit Using AI**, shmlkv. 2026.
+
 - [[pdf](https://arxiv.org/pdf/2105.01171.pdf)] - **Machine Learning Applications for Therapeutic Tasks with Genomics Data**, K. Huang, et al. 2021.
 
 - [[pdf](https://arxiv.org/pdf/2012.01976.pdf)] - **Patient similarity: methods and applications**, L. Dai, et al. 2020.
